@@ -78,3 +78,25 @@ Future Improvements
 Author
 
 Developed as a BCA final-year portfolio project.
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/Home%20Page.png)
+
+### Admin Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/Dashboard%201.png)
+
+### Student Management
+![Student Management](screenshots/Student.png)
+
+### Student Registration
+![Student Registration](screenshots/Student%20Registration.png)
+
+### Attendance Management
+![Attendance Manager](screenshots/Attendance%20Manager.png)
+
+### Internship Analytics
+![Internship Analytics](screenshots/Internship%20Analytics.png)
