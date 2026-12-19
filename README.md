@@ -1,16 +1,80 @@
-# React + Vite
+EduPortal – Student Management and Placement Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+EduPortal is a React-based web application designed to simplify student management and placement activities in educational institutions.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Student Management
 
-## React Compiler
+* Add, edit, delete and search student records.
+* View student profiles.
+* Export student records to CSV.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Attendance Management
 
-## Expanding the ESLint configuration
+* Manage student attendance.
+* View attendance percentages.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Placement Management
+
+* Explore internship opportunities.
+* Submit internship applications.
+* Edit and delete applications.
+* Update application status: Submitted, Selected or Rejected.
+
+Admin Dashboard
+
+* Dashboard with student and application statistics.
+* Internship application analytics with a pie chart.
+* Admin profile section.
+
+Technologies Used
+
+* React.js
+* JavaScript
+* HTML5
+* CSS3
+* Vite
+* Recharts
+* Browser LocalStorage
+
+Installation and Setup
+
+1. Clone this repository:
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Open the project folder:
+
+cd StudentPlacementPortal
+
+3. Install dependencies:
+
+npm install
+
+4. Start the development server:
+
+npm run dev
+
+5. Open the local URL displayed in your terminal.
+
+Demo Login
+
+This project includes a frontend-only demo login.
+
+Demo username: demo
+
+Demo password: EduPortal@123
+
+Note: This is a demonstration project. It does not currently use backend authentication or a database. Application data is stored in browser LocalStorage. Do not enter real or sensitive student information.
+
+Future Improvements
+
+* Backend integration.
+* Database connectivity.
+* Secure authentication.
+* Student and administrator role management.
+
+Author
+
+Developed as a BCA final-year portfolio project.
